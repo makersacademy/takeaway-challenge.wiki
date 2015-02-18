@@ -13,9 +13,9 @@
 * SMS Functionality should not be in restaurant, should be in wrapper class ++
 * avoid hard coding menu +++ 
 * use inject where possible +++
-* don't do anything more complex than specified in the brief +++
+* don't do anything more complex than specified in the brief ++++
 * credentials in env variables +++
-* indentation +++ 
+* indentation ++++ 
 * move magic numbers to constant ++
 * prefer attr_reader over attr_accessor ++ 
 * single responsibility ++
@@ -40,6 +40,8 @@
 * only raise for exceptional behaviour
 * DRY things out
 * match up variable names for least surprise, e.g. dishes for array of dishes, rather than food_holder
+* avoid doing things that will throw hard to understand errors in corner cases, i.e. unplanned things
+* avoid regrabbing reference to same object when you already have reference
 
 **tests**
 
