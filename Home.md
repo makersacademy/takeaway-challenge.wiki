@@ -9,19 +9,20 @@
 
 **code**
 
+* don't mix interface with logic ++++
 * SMS Functionality should not be in restaurant, should be in wrapper class ++
 * avoid hard coding menu +++ 
-* avoid long methods + 
-* don't do anything more complex than specified in the brief +++
-* prefer attr_reader over attr_accessor ++ 
 * use inject where possible +++
-* don't mix interface with logic ++++
-* prefer attr_reader over def var; @var; end
-* move magic numbers to constant ++
+* don't do anything more complex than specified in the brief +++
 * credentials in env variables +++
+* indentation +++ 
+* move magic numbers to constant ++
+* prefer attr_reader over attr_accessor ++ 
+* single responsibility ++
+* avoid long methods + 
 * avoid classes, methods, variables that are not used
 * avoid numbers with + on front - phone numbers
-* indentation +++ 
+* prefer attr_reader over def var; @var; end
 * prefer [] over Array.new
 * do short methods
 * delete commented code
@@ -30,7 +31,6 @@
 * no need to do "== false" or "== true" in ruby
 * avoid comments
 * modules are object so should be CamelCase
-* single responsibility ++
 * do end for multiple line blocks, {} for single
 * early raise errors 
 * avoid code that's never executed
