@@ -1,6 +1,6 @@
 # Common Gotchas
 
-* Ask don't tell
+* https://pragprog.com/articles/tell-dont-ask 
 * separation of concerns
 * inappropriate intimacy 
 
