@@ -1,6 +1,6 @@
 # Common Gotchas
 
-* Tell don't ask
+* Ask don't tell
 * separation of concerns
 * inappropriate intimacy 
 
